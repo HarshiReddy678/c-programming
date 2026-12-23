@@ -10,7 +10,7 @@ int main()
   }
   else
   {
-    while (num>=0)
+    while (num>0)
     {
       digit = num%10;
       if (digit<smallest)
